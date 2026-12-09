@@ -1,20 +1,20 @@
 {
-  "name": "mypy_boto3_sqs",
-  "package": "mypy-boto3-sqs",
-  "version": "1.0.0",
-  "title": "مكتبة mypy_boto3_sqs — مكتبة mypy_boto3_sqs للغة APL للغة APL",
-  "description": "مكتبة mypy_boto3_sqs للغة APL. كلمات عربية للغة APL تلف حزمة mypy_boto3_sqs.",
-  "entry": "mypy_boto3_sqs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mypy-boto3-sqs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mypy_boto3_sqs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mypy_boto3_sqs"
+ "name": "mypy_boto3_sqs",
+ "package": "mypy-boto3-sqs",
+ "version": "1.0.0",
+ "title": "مكتبة mypy_boto3_sqs للغة APL",
+ "description": "مكتبة mypy_boto3_sqs للغة APL. كلمات عربية للغة APL تلف حزمة mypy_boto3_sqs.",
+ "entry": "mypy_boto3_sqs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mypy-boto3-sqs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mypy_boto3_sqs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mypy_boto3_sqs"
 }
